@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": false,
+        "amount": 30
+    },
+    "auditLog": "/Users/root-parth/document-processor/logs/error/.11f46499bdebc4fdf46084719b4dce80aaeb1704-audit.json",
+    "files": [
+        {
+            "date": 1774777650179,
+            "name": "/Users/root-parth/document-processor/logs/error/2026-03-29.log",
+            "hash": "fea020c037ed9b509abf58d2ee36d3885fb9937c2d65efee3a499b3f13c50ea8"
+        }
+    ],
+    "hashType": "sha256"
+}
